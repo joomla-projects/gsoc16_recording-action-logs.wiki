@@ -17,7 +17,7 @@ The following list is what I and my mentors thought of to be the features implem
 - If IP logging is activated, a notice should show to inform the admin that this is happening (perhaps a notice to agree to the once?)
 
 #### This page is for telling the users how to use this extension
-- 
+- https://github.com/joomla-projects/gsoc16_recording-action-logs/wiki/How-to-use-the-extension
 
 #### This page is for telling the developers how to extend this extension
 - 
