@@ -1,5 +1,5 @@
 # Download
-You can download the package that contains the component and the plugin from this link https://drive.google.com/open?id=0BwmAXJEKZjMlY0tKX0xVLVNLR3c
+Download the repository and install it as you insatll Joomla normally.
 # After Installation
 After installation you need first to activate the plugin so that the users actions can be logged.
 Go to `http://www.example.com/index.php?option=com_installer&view=manage` and look for a plugin called "**System - User actions Log**" and then activate it.
