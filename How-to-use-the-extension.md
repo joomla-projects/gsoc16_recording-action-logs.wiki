@@ -1,5 +1,5 @@
 # Download
-Download the repository and install it as you insatll Joomla normally.
+Download the repository and install it as you install Joomla normally.
 # After Installation
 After installation you need first to activate the plugin so that the users actions can be logged.
 Go to `http://www.example.com/index.php?option=com_installer&view=manage` and look for a plugin called "**System - User actions Log**" and then activate it.
