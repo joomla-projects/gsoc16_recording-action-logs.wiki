@@ -14,7 +14,7 @@ If your extension uses the [Joomla core events](https://docs.joomla.org/Plugin/E
 
 If you go and see the userlogs plugin from this link https://github.com/joomla-projects/gsoc16_recording-action-logs/blob/staging/plugins/system/userlogs/userlogs.php#L78 , you will find that all logs go through a function called `addLogsToDb` which has two parameters: $message, $context. 
 - **$message** : It's an array that contains the elements that you will need to add to the message of your event.
-- - For example:
+    - - For example:
 `$message = array(
 	'title' => $title_holder,
 	'isNew' => $isNew_string,
