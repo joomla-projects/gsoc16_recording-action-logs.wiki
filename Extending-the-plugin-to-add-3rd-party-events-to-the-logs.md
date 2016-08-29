@@ -1,6 +1,7 @@
 # Add Rows to the Database Tables
 Every extension that has events needed to be logged, needs to add its name to `#__user_logs_extensions` table as follows:
 - **extension** : The name of your extension (The one in the manifest file <name> tag)
+
 If you use events that are triggered by the system, you will need to add the following data to `#__user_logs_tables_data` table as follows:
 - **type_title** : The title that will be shown on the logs message. For example(New **article** created, its title is "Hello World") where `article` is the title for `com_content` component entries.
 - **type_alias** : <component name>.<type name>. For example: "com_content.article" or "com_content.category".
