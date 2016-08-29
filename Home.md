@@ -20,4 +20,4 @@ The following list is what I and my mentors thought of to be the features implem
 - https://github.com/joomla-projects/gsoc16_recording-action-logs/wiki/How-to-use-the-extension
 
 #### This page is for telling the developers how to extend this extension
-- 
+- https://github.com/joomla-projects/gsoc16_recording-action-logs/wiki/Extending-the-plugin-to-add-3rd-party-events-to-the-logs
