@@ -10,6 +10,7 @@ If you use events that are triggered by the system ([Joomla core events](https:/
 It's written like this `{"table_type":"Content","table_prefix":"JTable"}`
 
 # Extending the Plugin
+## Storing the logs
 If your extension uses the [Joomla core events](https://docs.joomla.org/Plugin/Events), you won't need to extend the plugin with more that adding your extension to the tables as mentioned above. But, if you have custom events that you need to add to the logs, you will need to make a plugin that when your events are trigger, it will add that action to the database.
 
 If you go and see the userlogs plugin from this link https://github.com/joomla-projects/gsoc16_recording-action-logs/blob/staging/plugins/system/userlogs/userlogs.php#L78 , you will find that all logs go through a function called `addLogsToDb` which has two parameters: $message, $context. 
@@ -22,3 +23,11 @@ If you go and see the userlogs plugin from this link https://github.com/joomla-p
 	'type'  => $type_title,
 );`
 - **$context** : It's a string of the name of the component that triggered the event. (`com_content`,`com_contacts` , etc.)
+## Viewing the logs
+The logs messages will be stored as JSON like string (For example `{"title":"Hello World","isNew":"true","event":"onContentAfterSave","type":"article"}`).
+
+To change this format into readable format, you will need to use the event `onLogMessagePrepare` which is triggered before showing the message. This event is triggered with two parameters:
+- **&$message** : The message that you need to change (passed by reference)
+- $extension : The extension that triggered the event.
+
+To see this event in action, you can take a look on it here https://github.com/joomla-projects/gsoc16_recording-action-logs/blob/staging/plugins/system/userlogs/userlogs.php#L572
